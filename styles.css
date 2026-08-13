@@ -1,0 +1,80 @@
+body{
+    background: white;
+    margin: 0;
+  }
+  main{
+    margin: 15px;
+    background: whitesmoke;
+    font-family: sans-serif;
+  }
+  h1{
+    padding: 45px 0 0px;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(57, 55, 55);
+  }
+  #intro{
+    text-align: center;
+    font-size: 0.9rem;
+    color: rgb(57, 55, 55);
+  }
+  #img-div{
+    background: white;
+    padding: 25px;
+    margin: 15px;
+  
+  }
+  #image{
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 15px;
+  }
+  #img-caption{
+    color: rgb(57, 55, 55);
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  img{
+    display: block;
+  }
+  h2{
+    padding: 45px 0 0px;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(57, 55, 55);
+    font-size: 1.1rem;
+  }
+  #tribute-info li{
+    font-weight: normal;
+    font-size: 0.9rem;
+    margin: 10px 50px 0 50px;
+    padding: 5px;
+    text-align: left;
+    line-height: 25px;
+  }
+  .year{
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  #quote, #quote-author{
+    margin: 10px 50px 0 80px;
+    text-align: left;
+    color: rgb(57, 55, 55);
+    font-size: 0.9rem;
+    font-weight: normal;
+    line-height: 25px;
+  }
+  #quote-author{
+    margin: 0px 50px 0 80px;
+    padding: 0 0 25px;
+    
+  }
+  #footer{
+    padding: 25px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.1rem;
+  }
+  #footer a{
+    color: rgb(64, 154, 184);
+  }
